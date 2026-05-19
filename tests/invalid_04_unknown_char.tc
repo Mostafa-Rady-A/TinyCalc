@@ -1,0 +1,3 @@
+"// Invalid Test 4: Unknown character '@'\n"+
+                "x := 10 @ 5;\n"+
+                "print x;" ;

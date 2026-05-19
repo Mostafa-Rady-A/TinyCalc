@@ -1,0 +1,12 @@
+"// Test 2: Arithmetic operator precedence\n" +
+                "// 2 + 3 * 4 should be parsed as 2 + (3 * 4)\n" +
+                "a := 2 + 3 * 4;\n" +
+                "print a;\n" +
+
+                "// Parentheses override precedence\n" +
+                "b := (2 + 3) * 4;\n" +
+                "print b;\n" +
+
+                "// Deeply nested\n" +
+                "c := ((10 - 2) * (3 + 1)) / 4;\n" +
+                "print c;\n" ;

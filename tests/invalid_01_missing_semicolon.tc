@@ -1,0 +1,4 @@
+"// Invalid Test 1: Missing semicolons\n" +
+                "x := 10\n" +
+                "y := x + 5;\n" +
+                "print y;\n" ;

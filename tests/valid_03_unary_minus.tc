@@ -1,0 +1,12 @@
+"// Test 3: Unary minus (optional extension)\n" +
+                "a := -5;\n" +
+                "print a;\n" +
+
+                "b := -a;\n" +
+                "print b;\n" +
+
+                "c := 10 + -3;\n" +
+                "print c;\n" +
+
+                "d := -(2 + 3);\n" +
+                "print d;\n" ;

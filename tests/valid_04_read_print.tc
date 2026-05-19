@@ -1,0 +1,7 @@
+"// Test 4: Read statements and chained computation\n" +
+                "read width;\n" +
+                "read height;\n" +
+                "area := width * height;\n" +
+                "print area;\n" +
+                "perimeter := 2 * (width + height);\n" +
+                "print perimeter;\n" ;

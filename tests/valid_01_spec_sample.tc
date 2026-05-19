@@ -1,0 +1,11 @@
+
+"// Sample program from the project specification\n" +
+                "x := 10;\n" +
+                "y := x + 5;\n" +
+                "print y;\n" +
+                "read n;\n" +
+                "result := (n + 3) * 2;\n" +
+                "print result;\n" +
+                "a := 4;\n" +
+                "b := a * (2 + 3);\n" +
+                "print b;\n";
